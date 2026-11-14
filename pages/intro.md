@@ -21,11 +21,11 @@ number of robots. This term is sometimes abbreviated as *type*.
 
 A **workspace deployment** is a physical realization of a workspace type, where
 parameters from the type take particular values like IP address or brand of a
-range finder. This term is sometimes abbreviated as *deployment*.
+range finder. This term is abbreviated as *deployment*.
 
 ## Instances
 
-The time during which a user has exclusive access to a workspace deployment is
+The time during which a user has exclusive access to a deployment is
 known as an **instance**.
 Ideally, each instance of a deployment is identical except for changes of
 user-defined parameters where available.
@@ -33,7 +33,7 @@ The process of
 requesting, getting credentials, and terminating an instance is similar to how
 you might get a "compute node" from a "cloud computing" company:
 
-1. Someone requests access using the unique ID of the workspace deployment.
+1. Someone requests access using the unique ID of the deployment.
 2. The remote user is connected to a container that is local to the robot.
 3. Their input/output can be constrained according to filter rules. For example,
    the "reboot" command is dropped, while getting sensor data is permitted.
