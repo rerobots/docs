@@ -268,7 +268,7 @@ bhand --fw-help
 ```
 
 or, equivalently, `bhand --raw \?`. Technical specifications are available from
-the [Brunel Hand product page](https://www.openbionics.com/shop/brunel-hand) by
+the [Brunel Hand product page](https://web.archive.org/web/20170912213254/https://www.openbionics.com/shop/brunel-hand) by
 [Open Bionics](https://www.openbionics.com/).
 
 ## Conclusion

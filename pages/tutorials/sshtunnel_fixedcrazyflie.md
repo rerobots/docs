@@ -128,7 +128,7 @@ apt-get install -y ros-kinetic-cv-camera
 ```
 
 To send thrust commands to the [Crazyflie
-quadrotor](https://www.bitcraze.io/crazyflie-2/) in this tutorial, `cfheadless`
+quadrotor](https://www.bitcraze.io/products/old-products/crazyflie-2-0/) in this tutorial, `cfheadless`
 must be installed. It is part of the [Crazyflie client
 software](https://github.com/bitcraze/crazyflie-clients-python).
 The current release can be installed from

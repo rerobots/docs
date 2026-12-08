@@ -3,7 +3,7 @@
 ## Summary
 
 In this tutorial, you are shown how to instantiate a workspace that is accessed
-over VPN and for which [LCM](https://lcm-proj.github.io/) provides messaging.
+over VPN and for which [LCM](https://lcm-proj.github.io/lcm/) provides messaging.
 
 If you think that something is missing, or if you find errors, please [contact
 us](https://rerobots.net/contact) or [open a
