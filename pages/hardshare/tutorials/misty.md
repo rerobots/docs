@@ -40,6 +40,11 @@ is sent directly to Misty via [rrhttp filter](/hardshare/filters). The advantage
 of only proxying is that instances start more quickly.
 
 
+```bash
+hardshare config --cprovider proxy
+```
+
+
 ## Check details via the rerobots CLI
 
 You can check the details associated with your Misty robot deployment through
