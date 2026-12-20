@@ -39,9 +39,13 @@ provide a host for running code locally to the Misty robot because HTTP traffic
 is sent directly to Misty via [rrhttp filter](/hardshare/filters). The advantage
 of only proxying is that instances start more quickly.
 
+For example, if the Misty robot is available on the local network at IP address
+192.168.0.144, then
 
 ```bash
 hardshare config --cprovider proxy
+hardshare config-addon -a mistyproxy --ip 127.0.0.1
+hardshare config --assign-proxy-command 'rrhttp 192.168.0.144:80'
 ```
 
 
